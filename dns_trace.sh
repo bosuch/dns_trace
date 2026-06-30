@@ -5,15 +5,15 @@
 #   Zone's own NS/A records -> Hosting provider (via IP whois)
 #
 # Usage:
-#   ./dns_trace.sh foutsestatelaw.com
-#   ./dns_trace.sh                # defaults to foutsestatelaw.com
+#   ./dns_trace.sh billosuch.com
+#   ./dns_trace.sh                # defaults to billosuch.com
 #
 # Requires: dig, whois  (install on macOS: brew install bind whois)
 #                       (install on Debian/Ubuntu: sudo apt install dnsutils whois)
 
 set -uo pipefail
 
-DOMAIN="${1:-foutsestatelaw.com}"
+DOMAIN="${1:-billosuch.com}"
 SEP="------------------------------------------------------------"
 
 command -v dig >/dev/null 2>&1 || { echo "Error: 'dig' not found. Install dnsutils/bind-tools."; exit 1; }
